@@ -1,0 +1,7 @@
+{
+  "name": "Grocery Check",
+  "description": "Scan product ingredients to identify harmful additives and healthy components tailored to your personal health profile.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
